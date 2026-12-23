@@ -1,0 +1,118 @@
+:root {
+/*POSTAL PRINCIPAL*/
+--color-fondo: #72191D;
+--color-titulo: #F2D9BB;
+--color-boton: #F2D9BB;
+--color-texto-boton: #72191D;
+
+/*VENTANA*/
+--color-ventana: #F2D9BB;
+--color-texto-ventana: #72191D;
+--color-boton-ventana: #72191D;
+--color-texto-boton-ventana: #F2D9BB;
+
+}
+
+/* CONFIGURACIÓN GENERAL */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-fondo);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* PANTALLA PRINCIPAL */
+
+.postal {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.postal h1 {
+    color: var(--color-titulo);
+    font-size: 45px;
+}
+
+.imagenPostal {
+    width: 250px;
+    height: auto;
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+#abrirMensaje {
+    background-color: var(--color-boton);
+    color: var(--color-texto-boton);
+    border: none;
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* VENTANA EMERGENTE */
+
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* CONTENIDO DE LA VENTANA */
+
+.contenidoModal {
+    background-color: var(--color-ventana);
+    color: var(--color-texto-ventana);
+    padding: 40px;
+    border-radius: 12px;
+    max-width: 500px;
+    width: 100%;
+    text-align: center;
+    position: relative;
+}
+
+.contenidoModal h2 {
+    font-size: 28px;
+}
+
+.contenidoModal p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+#volverInicio {
+    background-color: var(--color-boton-ventana);
+    color: var(--color-texto-boton-ventana);
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* EFECTO RATÓN */
+
+#abrirMensaje:hover {
+    transform: scale(1.05);
+}
+
+#volverInicio:hover {
+    transform: scale(1.05);
+}
